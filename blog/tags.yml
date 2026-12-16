@@ -1,0 +1,9 @@
+notes:
+  label: 学习笔记
+  permalink: /notes
+  description: 专业课与技术学习整理
+
+life:
+  label: 随笔
+  permalink: /life
+  description: 日常思考与复盘
