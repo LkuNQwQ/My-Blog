@@ -20,15 +20,14 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
+  url: 'https://my-blog-lku-n.vercel.app',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  // GitHub repo metadata
+  organizationName: 'LkuNQwQ',
+  projectName: 'My-Blog',
 
   onBrokenLinks: 'throw',
 
@@ -37,7 +36,7 @@ const config = {
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'zh-Hans',
-    locales: ['zh-Hans', ],
+    locales: ['zh-Hans'],
   },
 
   presets: [
@@ -82,7 +81,7 @@ const config = {
       },
       navbar: {
         title: 'Lkun的知识库和博客',
-           hideOnScroll: true,
+        hideOnScroll: true,
         logo: {
           alt: 'My Site Logo',
           src: 'img/logo.svg',
@@ -108,7 +107,7 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: '知识库',
             items: [
               {
                 label: '知识库首页',
